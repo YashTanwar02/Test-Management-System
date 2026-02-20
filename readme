@@ -100,5 +100,35 @@ class Config:
 - Multi-language support
 
 
+# 📸 Application Screenshots
 
+📝 Registration Page
+![Registration Page](images/registration.png)
+
+🔐 Login Page
+![Login Page](images/login.png)
+
+✅ Verification Page
+![Verification Page](images/verification.png)
+
+📊 Dashboard Page
+![Dashboard Page](images/dashboard.png)
+
+👤 User Page
+![User Page](images/user.png)
+
+🧪 Test Type Page
+![Test Type Page](images/test-type.png)
+
+📋 Test Master Page
+![Test Master Page](images/test-master.png)
+
+📌 Allocate Test Page
+![Allocate Test Page](images/allocate-test.png)
+
+🧑 User Test Page
+![User Test Page](images/user-test.png)
+
+📈 Reports Page
+![Reports Page](images/reports.png)
 
